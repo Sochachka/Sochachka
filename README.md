@@ -1,3 +1,5 @@
+![Яркий баннер: аналитика данных, графики и Python](./github-banner.jpg)
+
 <div align="center">
 
 # Привет, я Софья 👋
