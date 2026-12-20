@@ -1,4 +1,4 @@
-# Софья Демченко
+[![Софья Демченко · Аналитика, QA, ML и разработка](assets/stars-header.svg)](https://sofiya-demchenko-projects.majorbuddy16384.chatgpt.site/)
 
 Учусь на 2-м курсе СПбГУТ. Пишу на **Python и C++**, работаю с **SQL**, строю отчёты в **Power BI** и тестирую API. Ищу стажировку в Санкт-Петербурге или удалённо.
 
