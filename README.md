@@ -1,39 +1,25 @@
-# Софья
+# Софья Демченко
 
-Пишу на **Python**, работаю с **SQL**, тестирую API.
-
-Моё первое приложение — [планировщик задач](https://github.com/Sochachka/An-application-for-automating-tasks-in-a-small-company) для небольшой команды. Сделала интерфейс на CustomTkinter, сервер на Python и подключила SQLite.
-
-Ищу стажировку в Python-разработке или автоматизации. Санкт-Петербург или удалённо.
-
-<!-- [Личный сайт](https://example.com) -->
+Учусь на 2-м курсе СПбГУТ. Пишу на **Python и C++**, работаю с **SQL**, строю отчёты в **Power BI** и тестирую API. Ищу стажировку в Санкт-Петербурге или удалённо.
 
 ## Избранные проекты
 
-**[Киноклуб](https://github.com/Sochachka/movielens-recommender)**  
-Выбираешь любимые фильмы и получаешь десять рекомендаций. Под каждой видно, какой фильм из твоего списка сильнее всего повлиял на выбор. Модель я обучила на оценках MovieLens и подключила к приложению через [API на Flask](https://github.com/Sochachka/movielens-recommender/blob/main/app.py).
-
-**[Повторные покупки](https://github.com/Sochachka/retail-repeat-purchase)**  
-Сравнила два способа выбрать 300 клиентов для рассылки. За два тестовых месяца среди тех, кого отобрала модель, вернулись за покупками **78%**. При отборе по частоте и давности покупок — **73,8%**. [Скачать планировщик](https://raw.githubusercontent.com/Sochachka/retail-repeat-purchase/main/results/planner.html)
-
-**[Бронирование товара](https://github.com/Sochachka/reservation-api-qa)**  
-Написала [HTTP-сервис](https://github.com/Sochachka/reservation-api-qa/blob/main/service.py) и [восемь автотестов на Python](https://github.com/Sochachka/reservation-api-qa/blob/main/test_api.py). В одном из тестов два клиента одновременно пытаются забронировать по четыре товара из пяти. Тест проходит, если сервер подтверждает только одну бронь и в остатке числится один товар.
-
-## Данные и прогнозы
-
-| Проект | Задача |
+| Направление | Проект и результат |
 | --- | --- |
-| [Велопрокат](https://github.com/Sochachka/bike-demand-forecast) | Спрогнозировать число поездок на каждый час следующего дня. |
-| [S&P 500](https://github.com/Sochachka/sp500-volatility-forecast) | Проверить, улучшает ли VIX прогноз волатильности на неделю вперёд. |
-| [Online Retail](https://github.com/Sochachka/online-retail-sql-analytics) | Оценить удержание покупателей и найти товары с самой высокой суммой отмен. |
-| [Воздух в Пекине](https://github.com/Sochachka/beijing-air-quality-analysis) | Сравнить концентрацию PM2.5 на 12 станциях за одни и те же месяцы 2014 и 2016 годов. |
+| Аналитика данных | [Online Retail](https://github.com/Sochachka/online-retail-sql-analytics): SQL-анализ продаж, отмен и когортного удержания; запросы и скрипт для пересчёта результатов. |
+| BI | [Аналитика продаж магазина техники](https://github.com/Sochachka/power-bi-project): командный проект с моделью данных, мерами DAX и план-фактом. В репозитории есть отчёт и презентация. |
+| QA | [Бронирование товара](https://github.com/Sochachka/reservation-api-qa): 8 автотестов REST API на Python (`unittest`). При одновременных запросах проверяю не только ответы, но и фактический остаток. |
+| Системный и бизнес-анализ | [Пополнение станций велопроката](https://github.com/Sochachka/bike-redistribution-business-analysis): требования к рабочему месту диспетчера, бизнес-правила и критерии приёмки. |
+| ML | [Повторные покупки](https://github.com/Sochachka/retail-repeat-purchase): на двух тестовых месяцах сравнила модель с простым правилом отбора, Precision@300 составила 78,0% против 73,8%. Это качество отбора, а не эффект рассылки. |
+| Python | [Планировщик задач](https://github.com/Sochachka/An-application-for-automating-tasks-in-a-small-company): клиент на CustomTkinter, сервер на Python и SQLite для задач и истории статусов. |
+| PostgreSQL | [База данных MOBA](https://github.com/Sochachka/moba-postgresql): схема игроков, сезонов и рейтингов, ограничения, SQL-функции и демонстрационные запросы. |
 
 <details>
 <summary><strong>Ещё проекты</strong></summary>
 
-- **Python** · [Решение уравнений на Flask](https://github.com/Sochachka/Web-applications-for-calculating-x-to-the-5th-power-a-polynomial) · [Квантовые вычисления с Qiskit](https://github.com/Sochachka/quantum-computing-labs)
-- **Тестирование** · [Проверка данных о продажах](https://github.com/Sochachka/retail-data-quality-qa)
-- **Бизнес-анализ** · [Частичные возвраты](https://github.com/Sochachka/retail-returns-business-analysis) · [Перемещение велосипедов между станциями](https://github.com/Sochachka/bike-redistribution-business-analysis)
+- **ML и данные** · [Рекомендации фильмов](https://github.com/Sochachka/movielens-recommender) · [Прогноз спроса на велопрокат](https://github.com/Sochachka/bike-demand-forecast) · [Прогноз волатильности](https://github.com/Sochachka/sp500-volatility-forecast) · [Качество воздуха в Пекине](https://github.com/Sochachka/beijing-air-quality-analysis)
+- **QA и бизнес-анализ** · [Проверка данных о продажах](https://github.com/Sochachka/retail-data-quality-qa) · [Частичные возвраты](https://github.com/Sochachka/retail-returns-business-analysis)
+- **Python** · [Численное решение уравнений на Flask](https://github.com/Sochachka/Web-applications-for-calculating-x-to-the-5th-power-a-polynomial) · [Лабораторные работы с Qiskit](https://github.com/Sochachka/quantum-computing-labs)
 - **C++** · [Расчёт строительной сметы](https://github.com/Sochachka/dacha-planner) · [Многопоточная симуляция шахматных партий](https://github.com/Sochachka/chess-sync)
 
 </details>
