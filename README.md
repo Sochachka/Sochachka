@@ -1,8 +1,8 @@
-[![Софья Демченко · Аналитика, QA, ML и разработка](assets/stars-header.svg)](https://sofiya-demchenko-projects.majorbuddy16384.chatgpt.site/)
+[![Софья Демченко · Аналитика, QA, ML и разработка](assets/stars-header.svg)](https://sochachka.github.io/)
 
 Учусь на 2-м курсе СПбГУТ. Пишу на **Python и C++**, работаю с **SQL**, строю отчёты в **Power BI** и тестирую API. Ищу стажировку в Санкт-Петербурге или удалённо.
 
-**[Открыть сайт-портфолио](https://sofiya-demchenko-projects.majorbuddy16384.chatgpt.site)** · проекты по направлениям, скриншоты и интерактивные демо.
+**[Открыть сайт-портфолио](https://sochachka.github.io)** · проекты по направлениям, скриншоты и интерактивные демо.
 
 - **Элайза, открытая бета:** [технический отчёт о модели ответов](docs/eliza-model-report.md) · данные, проверка и ограничения.
 
